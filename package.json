@@ -1,0 +1,26 @@
+{
+  "name": "express-app-maker",
+  "version": "1.0.2",
+  "description": "CLI tool to create Node Express MongoDB project",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "express-app-maker": "./server.js"
+  },
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "cli",
+    "generator"
+  ],
+  "author": "Satyam Sharma",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "inquirer": "^13.3.0",
+    "boxen": "^8.0.1"
+  }
+}
