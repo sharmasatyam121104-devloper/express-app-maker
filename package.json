@@ -1,26 +1,68 @@
 {
   "name": "express-app-maker",
-  "version": "1.0.2",
-  "description": "CLI tool to create Node Express MongoDB project",
+  "version": "1.0.3",
+  "description": "Create production-ready Express.js + MongoDB backend projects in seconds with a powerful CLI.",
   "type": "module",
   "main": "server.js",
   "bin": {
     "express-app-maker": "./server.js"
   },
+  "files": [
+    "server.js",
+    "fileData.js",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "dev": "node server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharmasatyam121104-devloper/express-app-maker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sharmasatyam121104-devloper/express-app-maker/issues"
+  },
+  "homepage": "https://github.com/sharmasatyam121104-devloper/express-app-maker#readme",
   "keywords": [
-    "node",
     "express",
+    "expressjs",
+    "node",
+    "nodejs",
+    "mongodb",
+    "mongoose",
+    "backend",
+    "api",
+    "rest-api",
+    "server",
+    "boilerplate",
+    "starter",
+    "scaffold",
+    "template",
+    "generator",
     "cli",
-    "generator"
+    "create-app",
+    "express-cli",
+    "express-generator",
+    "backend-template",
+    "backend-starter",
+    "javascript",
+    "dotenv",
+    "npm-cli",
+    "project-generator",
+    "fullstack",
+    "web-development"
   ],
   "author": "Satyam Sharma",
   "license": "MIT",
   "dependencies": {
+    "boxen": "^8.0.1",
     "chalk": "^5.6.2",
     "inquirer": "^13.3.0",
-    "boxen": "^8.0.1"
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

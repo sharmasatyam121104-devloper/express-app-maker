@@ -2,16 +2,17 @@ export const serverDotJsContent = `
 import connectDB from "./src/config/db.js";
 connectDB();
 
-import dotenv from 'dotenv'
-dotenv.config()
+import dotenv from 'dotenv';
+dotenv.config();
 
-import express from 'express'
-const app = express()
-import chalk from 'chalk'; 
+import express from 'express';
+const app = express();
+
+import chalk from 'chalk';
 import boxen from 'boxen';
 
-app.use(express.json())
-app.use(express.urlencoded({extended: false}))
+app.use(express.json());
+app.use(express.urlencoded({ extended: false }));
 
 app.get('/', (req, res) => {
   res.json({
@@ -26,7 +27,9 @@ const PORT = process.env.PORT || 3000;
 const ENV = process.env.NODE_ENV || 'development';
 
 app.listen(PORT, () => {
-  const isDev = ENV.toLowerCase() === 'dev' || ENV.toLowerCase() === 'development';
+  const isDev =
+    ENV.toLowerCase() === 'dev' || ENV.toLowerCase() === 'development';
+
   const envLabel = isDev ? ' DEVELOPMENT ' : ' PRODUCTION ';
 
   const message = [
@@ -50,6 +53,16 @@ app.listen(PORT, () => {
 
   console.log(boxen(message, boxOptions));
 });
+
+// -----------------------------------------------------------------------------
+// SIMPLE SERVER (Optional)
+// If you don't want to use Chalk & Boxen,
+// remove the above app.listen() and uncomment the code below.
+// -----------------------------------------------------------------------------
+
+// app.listen(PORT, () => {
+//   console.log(\`Server running on http://localhost:\${PORT}\`);
+// });
 `;
 
 
